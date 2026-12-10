@@ -1,468 +1,269 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>RainWater Harvesting</title>
-    <style>
-        body {
-            margin: 0;
-            display: flex;
-            flex-direction: column;
-        }
-
-        body {
-            font-family: 'Open Sans', sans-serif;
-        }
-
-        h1,
-        h2,
-        h3,
-        h4,
-        h5,
-        h6,
-        button,
-        nav {
-            font-family: 'Poppins', sans-serif;
-             color: #166534;
-        }
-
-        h1 {
-            font-weight: 700;
-        }
-
-        p {
-            line-height: 1.7;
-        }
-
-
-        nav {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .btns {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-
-        }
-
-        nav {
-
-            background-color: rgb(28, 26, 26);
-            color: white;
-            width: 35vh;
-            height: 100vh;
-            align-items: center;
-            position: fixed;
-
-        }
-
-        nav a {
-            margin-top: 0.1rem;
-            color: aliceblue;
-            text-decoration: none;
-            padding: 1rem 6.7rem;
-            transition: 1s ease-in;
-        }
-
-        nav a:hover {
-            margin-top: 0.1rem;
-            color: aliceblue;
-            text-decoration: underline;
-
-
-        }
-
-        #head {
-            font-size: 1.5rem;
-        }
-
-        .main {
-            margin-left: 35vh;
-            width: calc(100% - 35vh);
-            display: flex;
-            flex-direction: column;
-            text-align: center;
-            align-items: center;
-        }
-
-        #main-img {
-           /* margin-left: 35vh; */
-           width: 80vw;
-           height: 70vh;
-           object-fit: contain;
-        }
-
-        #logo {
-            margin-top: 0.2rem;
-        }
-
-        #head-btn {
-            margin-top: 1rem;
-
-        }
-        #head2{
-            margin: 0;
-            margin-top: 2rem;
-        }
-        
-.methods {
-    max-width: 1100px;
-    margin: 60px auto;
-    padding: 20px;
-    font-family: 'Open Sans', sans-serif;
-}
-
-.methods h1 {
-    font-family: 'Poppins', sans-serif;
-    font-size: 36px;
-    color: #166534;
-    text-align: center;
-}
-
-.intro {
-    text-align: center;
-    line-height: 1.8;
-    color: #555;
-    margin-bottom: 35px;
-}
-
-.method {
-    padding: 20px;
-    margin-bottom: 20px;
-    border-left: 4px solid #16a34a;
-    background: #f0fdf4;
-    border-radius: 8px;
-}
-
-.method h2 {
-    font-family: 'Poppins', sans-serif;
-    color: #166534;
-    font-size: 22px;
-}
-
-.method p {
-    line-height: 1.8;
-    color: #374151;
-}
-
-.construction-guide {
-    max-width: 1000px;
-    margin: 60px auto;
-    padding: 25px;
-    font-family: 'Open Sans', sans-serif;
-    color: #263238;
-}
-
-.construction-guide h1 {
-    font-family: 'Poppins', sans-serif;
-    color: #166534;
-    font-size: 36px;
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-.guide-intro {
-    text-align: center;
-    line-height: 1.8;
-    color: #555;
-    margin-bottom: 40px;
-}
-
-.guide-step,
-.guide-section {
-    padding: 24px;
-    margin-bottom: 22px;
-    background: #f0fdf4;
-    border-left: 5px solid #16a34a;
-    border-radius: 10px;
-}
-
-.guide-step h2,
-.guide-section h2,
-.guide-note h2 {
-    font-family: 'Poppins', sans-serif;
-    color: #166534;
-    font-size: 22px;
-    margin-top: 0;
-}
-
-.guide-step p,
-.guide-section p,
-.guide-note p {
-    font-size: 16px;
-    line-height: 1.8;
-}
-
-.guide-section ul {
-    padding-left: 24px;
-    line-height: 2;
-}
-
-.guide-note {
-    padding: 24px;
-    border: 1px solid #f59e0b;
-    background: #fffbeb;
-    border-radius: 10px;
-}
-
-@media (max-width: 600px) {
-    .construction-guide {
-        padding: 15px;
-        margin: 30px auto;
-    }
-
-    .construction-guide h1 {
-        font-size: 28px;
-    }
-
-    .guide-step,
-    .guide-section,
-    .guide-note {
-        padding: 18px;
-    }
-}
-
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore rainwater harvesting, water conservation, agriculture initiatives, farmer resources and government projects in India.">
+<meta name="theme-color" content="#166534">
+<title>Rainwater — Every Drop Counts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#166534;--green2:#15803d;--bright:#16a34a;--pale:#f0fdf4;--pale2:#dcfce7;--ink:#17251c;--muted:#647067;--line:#e4ebe5;--white:#fff;--amber:#f59e0b;--shadow:0 14px 40px rgba(22,101,52,.09);--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#fff;color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}h1,h2,h3,h4,nav,.brand{font-family:Manrope,sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}.container{width:min(1160px,calc(100% - 40px));margin:auto}.topbar{background:#104b28;color:#e8f8ec;font-size:13px;padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.navbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;font-size:23px;color:var(--green);letter-spacing:-1px}.brand span{color:var(--bright)}.nav-links{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:700;color:#405247}.nav-links a:hover{color:var(--bright)}.nav-cta,.btn{border:0;border-radius:999px;padding:12px 19px;background:var(--green);color:#fff;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}.nav-cta:hover,.btn:hover{background:#0f4d27;transform:translateY(-2px)}.menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:9px 12px;color:var(--green)}
+.hero{background:linear-gradient(110deg,rgba(8,48,24,.92),rgba(22,101,52,.78)),url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2000&q=85') center/cover;color:white;padding:94px 0 86px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(220,252,231,.15);border:1px solid rgba(220,252,231,.28);padding:7px 13px;border-radius:999px;color:#dcfce7;font-size:12px;font-weight:800;letter-spacing:.7px;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.08;letter-spacing:-2.8px;margin:20px 0}.hero h1 span{color:#bbf7d0}.hero p{font-size:17px;color:#e1f1e5;max-width:620px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn.light{background:#fff;color:var(--green)}.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.55);color:#fff}.hero-note{margin-top:23px;font-size:12px;color:#d0e6d5}.hero-card{background:rgba(255,255,255,.96);color:var(--ink);padding:25px;border-radius:24px;box-shadow:0 25px 70px rgba(0,0,0,.2);transform:rotate(1deg)}.hero-card img{width:100%;height:190px;object-fit:cover;border-radius:15px}.hero-card h3{margin:16px 0 5px;color:var(--green)}.hero-card p{color:var(--muted);font-size:14px;margin:0}.hero-card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:17px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.section{padding:78px 0}.section.soft{background:#f7fbf8}.section-head{max-width:720px;margin-bottom:32px}.kicker{color:var(--green2);font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}.section h2{font-size:clamp(29px,4vw,42px);line-height:1.15;letter-spacing:-1.4px;margin:10px 0 12px;color:#173b25}.section-head p{color:var(--muted);margin:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-32px;position:relative;z-index:2}.stat{background:white;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:16px;padding:22px}.stat strong{display:block;color:var(--green);font:800 26px Manrope}.stat span{font-size:12px;color:var(--muted)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.22s}.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.card img{width:100%;height:190px;object-fit:cover;display:block}.card-body{padding:20px}.tag{display:inline-block;background:var(--pale2);color:var(--green);font-size:11px;font-weight:800;padding:5px 9px;border-radius:999px}.card h3{font-size:19px;line-height:1.35;margin:12px 0 8px}.card p{font-size:14px;color:var(--muted);margin:0 0 15px}.read-link{font-size:13px;font-weight:800;color:var(--green)}.read-link:hover{text-decoration:underline}
+.news-toolbar{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin:24px 0}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter-btn{border:1px solid var(--line);background:white;color:#526057;border-radius:999px;padding:9px 14px;font-size:12px;font-weight:800}.filter-btn.active,.filter-btn:hover{background:var(--green);border-color:var(--green);color:#fff}.news-search{border:1px solid var(--line);border-radius:999px;padding:10px 15px;min-width:220px;outline:none}.news-search:focus{border-color:var(--bright)}.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.news-card{border:1px solid var(--line);border-radius:17px;padding:20px;display:flex;flex-direction:column;min-height:260px;background:#fff}.news-card h3{font-size:17px;line-height:1.4;margin:12px 0 8px}.news-card p{font-size:13px;color:var(--muted);margin:0 0 15px}.news-meta{font-size:11px;color:#7b877e;margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}.news-empty{grid-column:1/-1;padding:35px;text-align:center;background:#f7fbf8;border:1px dashed #b9d5c0;border-radius:16px;color:var(--muted)}.api-panel{background:#f0fdf4;border:1px solid #ccebd4;padding:18px;border-radius:16px;margin-top:20px}.api-panel summary{font-weight:800;color:var(--green);cursor:pointer}.api-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:13px}.api-row input{flex:1;min-width:220px;border:1px solid #c9dfce;border-radius:10px;padding:11px 13px;background:white}.small-note{font-size:12px;color:var(--muted);margin:10px 0 0}
+.project-card{display:grid;grid-template-columns:.8fr 1.2fr;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-bottom:18px}.project-card img{height:100%;min-height:260px;width:100%;object-fit:cover}.project-content{padding:27px}.project-content h3{font-size:23px;margin:10px 0}.project-content p{color:var(--muted);font-size:14px}.project-facts{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.fact{background:var(--pale);color:var(--green);border-radius:10px;padding:8px 11px;font-size:12px;font-weight:800}
+.calculator{display:grid;grid-template-columns:1fr 1fr;gap:30px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}.form-group{margin:0 0 17px}.form-group label{display:block;font-size:13px;font-weight:800;margin-bottom:7px}.form-group input{width:100%;border:1px solid #dce6de;border-radius:11px;padding:12px;outline:none}.form-group input:focus{border-color:var(--bright)}.result-box{background:var(--green);color:white;border-radius:18px;padding:26px;display:flex;flex-direction:column;justify-content:center}.result-box span{font-size:13px;color:#d8f4df}.result-box strong{font:800 clamp(34px,5vw,48px) Manrope;margin:7px 0}.result-box p{font-size:13px;color:#d8f4df;margin:0}
+.resource-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.resource{padding:20px;border-radius:17px;background:white;border:1px solid var(--line)}.resource .emoji{font-size:26px}.resource h3{font-size:16px;margin:10px 0 5px}.resource p{font-size:12px;color:var(--muted);margin:0 0 12px}
+.methods-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.method{padding:22px;background:white;border:1px solid var(--line);border-radius:17px}.method-num{width:35px;height:35px;display:grid;place-items:center;border-radius:11px;background:var(--pale2);color:var(--green);font-weight:800}.method h3{font-size:17px;margin:13px 0 6px}.method p{font-size:13px;color:var(--muted);margin:0}
+.cta{background:linear-gradient(120deg,#104b28,#166534);color:#fff;border-radius:24px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{color:white;margin:0 0 8px}.cta p{color:#d8f4df;margin:0}
+footer{background:#102d1b;color:#d9e8dc;padding:50px 0 22px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footer-grid h3{color:white;font-size:16px}.footer-grid p,.footer-grid a{font-size:13px;color:#b9cbbd}.footer-links{display:grid;gap:8px}.footer-bottom{border-top:1px solid #31513a;margin-top:32px;padding-top:18px;font-size:12px;color:#9eb4a3;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.notice{font-size:12px;color:var(--muted);margin-top:16px}.mobile-only{display:none}
+@media(max-width:900px){.nav-links{gap:13px}.hero-grid{gap:25px}.stats{grid-template-columns:repeat(2,1fr)}.grid-3,.news-grid{grid-template-columns:repeat(2,1fr)}.resource-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.container{width:min(100% - 28px,1160px)}.topbar .container{justify-content:center;text-align:center}.nav-inner{height:66px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.nav-links.open{display:flex}.nav-cta{display:none}.hero{padding:65px 0}.hero-grid{grid-template-columns:1fr}.hero h1{letter-spacing:-1.8px}.hero-card{max-width:430px;transform:none}.section{padding:58px 0}.grid-3,.news-grid,.methods-grid{grid-template-columns:1fr}.project-card{grid-template-columns:1fr}.project-card img{height:190px;min-height:0}.calculator{grid-template-columns:1fr;padding:18px}.resource-grid{grid-template-columns:1fr 1fr}.cta{padding:26px;display:block}.cta .btn{margin-top:18px}.footer-grid{grid-template-columns:1fr;gap:18px}.news-search{width:100%}}
+@media(max-width:390px){.stats{grid-template-columns:1fr 1fr}.stat{padding:16px}.resource-grid{grid-template-columns:1fr}}
+</style>
 </head>
-
-<body >
-    <nav>
-        <div id="logo" style="text-align: center;">Rainwater.</div>
-        <div class="btns" style="justify-content: center;">
-            <a id="head-btn" href="#">Home</a>
-            <a href="#">Methods</a>
-            <a href="#">Construction</a>
-            <a href="#">Gov Support</a>
-            <a href="#">Contact</a>
-        </div>
+<body>
+<div class="topbar"><div class="container"><span>🌱 Water security starts with every one of us</span><span>Knowledge • Conservation • Agriculture</span></div></div>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="#home">Rainwater<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#initiatives">Major Initiatives</a><a href="#news">Latest News</a><a href="#harvesting">Harvesting</a><a href="#calculator">Calculator</a><a href="#farmers">Farmers' Corner</a>
     </nav>
-    <div class="main">
-        <h1 id="head">Save Rain Today, Secure Water Tomorrow</h1>
-        <img id="main-img"
-            src="https://media.geeksforgeeks.org/wp-content/uploads/20231108115542/Rainwater-Harvesting.png"
-            alt="Rainwater">
-<br><br>
-        <h2 id="head2">Every Drop Counts — Save Water, Save Life</h2>
-        <h4>Harvest Rainwater, Build a Better Future</h4>
-        <p>Water is one of the most precious resources on Earth, yet millions of people face water shortages every year.
-            Rainwater harvesting is a simple, eco-friendly solution that helps us collect and store rainwater for future
-            use instead of letting it go to waste.
-            By collecting rainwater from rooftops and other suitable surfaces, we can reduce water wastage, recharge
-            groundwater, support agriculture, and create a more sustainable environment. Every home, school, college,
-            and community can contribute to water conservation by adopting rainwater harvesting practices.</p>
-    </div>
+    <a class="nav-cta" href="#calculator">Calculate Water ↗</a>
+  </div>
+</header>
 
-    <hr style="height: 2px; width: 50%;margin-left: 70vh;   align-items: center; background-color: rgb(71, 56, 56);" >
-<section class="methods" id="methods" style="margin-left: 35vh;">
-    <h1>Methods of Rainwater Harvesting</h1>
-    <p class="intro">
-        Rainwater harvesting can be done in different ways depending on
-        the available space, rainfall, and water requirements. The main
-        methods help collect, store, and conserve rainwater for future use.
-    </p>
-
-    <div class="method">
-        <h2>1. Rooftop Rainwater Harvesting</h2>
-        <p>
-            Rooftop rainwater harvesting involves collecting rainwater
-            from rooftops using gutters and pipes. The collected water
-            passes through filters and is stored in tanks for later use.
-            It is one of the simplest methods for homes, schools, and
-            commercial buildings.
-        </p>
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">💧 Water is our shared future</span>
+      <h1>Save Rain Today.<br><span>Secure Tomorrow.</span></h1>
+      <p>Explore rainwater harvesting, discover India's water conservation projects, follow agricultural developments and learn practical ways to protect every drop.</p>
+      <div class="hero-actions"><a class="btn light" href="#harvesting">Explore Solutions ↗</a><a class="btn ghost" href="#news">Explore Latest Updates</a></div>
+      <div class="hero-note">An educational portal for communities, students and farmers.</div>
     </div>
-
-    <div class="method">
-        <h2>2. Surface Runoff Harvesting</h2>
-        <p>
-            Surface runoff harvesting collects rainwater that flows
-            over the ground during rainfall. This water is directed into
-            ponds, reservoirs, or storage structures. It is especially
-            useful for agriculture, community water supplies, and
-            managing rainwater in open areas.
-        </p>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=900&q=85" alt="Waterfall flowing into a green landscape">
+      <h3>Every drop has a purpose.</h3>
+      <p>Collect rainwater, recharge groundwater and use water wisely for a resilient future.</p>
+      <div class="hero-card-foot"><span>WATER CONSERVATION</span><strong style="color:#166534">RAINWATER.</strong></div>
     </div>
-
-    <div class="method">
-        <h2>3. Groundwater Recharge</h2>
-        <p>
-            Groundwater recharge allows rainwater to seep into the soil
-            and replenish underground water reserves. Recharge pits,
-            trenches, and suitable recharge wells can be used for this
-            purpose. Proper filtration and site assessment are important
-            to prevent groundwater contamination.
-        </p>
-    </div>
-
-    <div class="method">
-        <h2>4. Rainwater Storage Tanks</h2>
-        <p>
-            In this method, rainwater is collected from rooftops or
-            other suitable surfaces and stored in tanks for future use.
-            The stored water can be used for gardening, cleaning,
-            washing, and irrigation, depending on its quality and
-            intended purpose.
-        </p>
-    </div>
-
-    <div class="method">
-        <h2>5. Recharge Pits and Trenches</h2>
-        <p>
-            Recharge pits and trenches are structures designed to
-            collect filtered rainwater and help it infiltrate into
-            the ground. They are useful in suitable locations where
-            soil conditions allow water to percolate effectively.
-            Regular maintenance prevents blockage and improves
-            performance.
-        </p>
-    </div>
-
-    <div class="method">
-        <h2>6. Traditional Rainwater Harvesting</h2>
-        <p>
-            Traditional systems such as tankas, johads, kunds, and
-            baoris have been used for generations, especially in
-            Rajasthan. These structures collect or store rainwater
-            and demonstrate how local communities have adapted to
-            water scarcity and dry climatic conditions.
-        </p>
-    </div>
+  </div>
 </section>
 
-<section class="construction-guide" id="construction" style="margin-left: 35vh;">  
+<div class="container stats">
+  <div class="stat"><strong>1.55 Cr+</strong><span>Structures reported under JSJB initiative*</span></div>
+  <div class="stat"><strong>42,000 ha</strong><span>Planned irrigation coverage in Banswara project*</span></div>
+  <div class="stat"><strong>338</strong><span>Villages in the Upper High Level Canal project*</span></div>
+  <div class="stat"><strong>Every Drop</strong><span>One shared responsibility</span></div>
+</div>
+<div class="container"><p class="notice">*Figures refer to specific government-reported initiatives and project plans, not live measurements. See source links in Major Initiatives.</p></div>
 
-    <h1>Rainwater Harvesting Construction Guide</h1>
-
-    <p class="guide-intro">
-        Building a rainwater harvesting system is an effective way
-        to conserve water and reduce water wastage. Follow this
-        step-by-step guide to understand how to plan, construct,
-        and maintain a basic rooftop rainwater harvesting system.
-    </p>
-
-    <!-- Materials Required -->
-    <div class="guide-section">
-        <h2>1. Materials Required</h2>
-        <p>Collect the following materials before starting construction:</p>
-
-        <ul>
-            <li>PVC pipes and connectors</li>
-            <li>Roof gutters and downpipes</li>
-            <li>Rainwater filter or filter mesh</li>
-            <li>First-flush diverter</li>
-            <li>Water storage tank with a lid</li>
-            <li>Gravel, coarse sand, and filter media if required</li>
-            <li>Pipe clamps, sealants, and suitable fittings</li>
-            <li>Overflow pipe and drainage arrangements</li>
-        </ul>
-    </div>
-
-    <!-- Step 1 -->
-    <div class="guide-step">
-        <h2>2. Step 1: Select the Catchment Area</h2>
-        <p>
-            Choose a suitable rooftop or other clean catchment surface.
-            Measure its area and inspect it for dirt, damaged sections,
-            and possible sources of contamination. The roof area and
-            local rainfall help determine how much water can be collected.
-        </p>
-    </div>
-
-    <!-- Step 2 -->
-    <div class="guide-step">
-        <h2>3. Step 2: Install Gutters and Pipes</h2>
-        <p>
-            Install gutters along suitable roof edges to collect rainwater.
-            Connect the gutters to downpipes that direct water towards
-            the filter and storage tank. Secure all pipes properly and
-            provide a suitable slope so water flows without stagnating.
-        </p>
-    </div>
-
-    <!-- Step 3 -->
-    <div class="guide-step">
-        <h2>4. Step 3: Install a First-Flush System</h2>
-        <p>
-            A first-flush diverter directs the initial rainfall away from
-            the storage tank. This helps remove some dust, leaves, and
-            contaminants accumulated on the roof before cleaner rainwater
-            enters the collection system.
-        </p>
-    </div>
-
-    <!-- Step 4 -->
-    <div class="guide-step">
-        <h2>5. Step 4: Set Up the Filtration Unit</h2>
-        <p>
-            Install a suitable filter to remove leaves, debris, and
-            suspended particles. Depending on the system design, filter
-            media may include mesh, gravel, or sand. Filters must be
-            accessible for regular cleaning and maintenance.
-        </p>
-    </div>
-
-    <!-- Step 5 -->
-    <div class="guide-step">
-        <h2>6. Step 5: Install the Storage Tank</h2>
-        <p>
-            Place a suitable water storage tank on a stable, level base
-            designed to support its full weight when filled. Connect the
-            filtered water inlet and provide a covered, mosquito-proof
-            opening, a suitable overflow pipe, and an accessible cleaning
-            arrangement.
-        </p>
-    </div>
-
-    <!-- Step 6 -->
-    <div class="guide-step">
-        <h2>7. Step 6: Create a Groundwater Recharge Structure</h2>
-        <p>
-            If groundwater recharge is planned instead of storage, a
-            suitable recharge pit or trench may be constructed after
-            assessing the soil, groundwater conditions, and local
-            regulations. Filter incoming water and ensure the structure
-            will not introduce contaminants into groundwater.
-        </p>
-    </div>
-
-    <!-- Step 7 -->
-    <div class="guide-step">
-        <h2>8. Step 7: Test the System</h2>
-        <p>
-            Before regular use, test the system during rainfall or with
-            a controlled water flow. Check pipe joints, filters, tank
-            connections, and overflow drainage for leaks or blockages.
-            Correct any problems before operating the system routinely.
-        </p>
-    </div>
-
-    <!-- Maintenance -->
-    <div class="guide-section">
-        <h2>9. Maintenance and Safety</h2>
-        <ul>
-            <li>Clean rooftops and gutters before the rainy season.</li>
-            <li>Inspect and clean filters regularly.</li>
-            <li>Keep storage tanks covered and mosquito-proof.</li>
-            <li>Check pipes, joints, and overflow outlets for blockages.</li>
-            <li>Never enter a storage tank or pit without proper safety procedures.</li>
-            <li>Test and treat water appropriately before drinking.</li>
-        </ul>
-    </div>
-
-    <div class="guide-note">
-        <h2>Important Note</h2>
-        <p>
-            Construction requirements vary according to roof type, rainfall,
-            soil conditions, groundwater depth, and intended water use.
-            Consult a qualified professional for structural work, large
-            storage tanks, and groundwater recharge designs.
-        </p>
-    </div>
-
+<section class="section soft" id="initiatives">
+  <div class="container">
+    <div class="section-head"><span class="kicker">Government & community action</span><h2>Major Water Projects & Initiatives</h2><p>Explore real programmes and infrastructure developments that support water conservation, irrigation and rural resilience.</p></div>
+    <article class="project-card">
+      <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=85" alt="Agricultural fields and green landscape">
+      <div class="project-content"><span class="tag">RAJASTHAN • IRRIGATION PROJECT</span><h3>Upper High Level Canal Project</h3><p>The Rajasthan government's project aims to provide lift irrigation to agricultural land across 338 villages in Banswara district. The announced project cost is approximately ₹2,500 crore, with around 42,000 hectares planned to receive irrigation water.</p><div class="project-facts"><span class="fact">₹2,500 crore project</span><span class="fact">42,000 hectares planned</span><span class="fact">338 villages</span></div><a class="read-link" href="https://cmo.rajasthan.gov.in/pressreleasedetail/243173" target="_blank" rel="noopener">Read Rajasthan CMO announcement ↗</a></div>
+    </article>
+    <article class="project-card">
+      <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1000&q=85" alt="Green landscape and water conservation environment">
+      <div class="project-content"><span class="tag">RAJASTHAN • WATER CONSERVATION</span><h3>Mukhyamantri Jal Swavlamban Abhiyan 2.0</h3><p>This state initiative focuses on water conservation, groundwater recharge and rural livelihoods through anicuts, check dams, ponds, johads, restoration of traditional sources and recharge structures.</p><div class="project-facts"><span class="fact">Village participation</span><span class="fact">Groundwater recharge</span><span class="fact">Traditional water bodies</span></div><a class="read-link" href="https://cmo.rajasthan.gov.in/programdetail/237851" target="_blank" rel="noopener">Read Rajasthan CMO update ↗</a></div>
+    </article>
+    <article class="project-card">
+      <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1000&q=85" alt="Farmland with irrigation">
+      <div class="project-content"><span class="tag">INDIA • NATIONAL CAMPAIGN</span><h3>Jal Sanchay Jan Bhagidari: Catch the Rain</h3><p>The 2026 campaign brings community participation and rainwater harvesting together, with a focus on low-cost structures, groundwater recharge, restoration of water assets and local water security.</p><div class="project-facts"><span class="fact">Launched 1 June 2026</span><span class="fact">Community-led action</span><span class="fact">Rainwater harvesting</span></div><a class="read-link" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295541&lang=1&reg=3" target="_blank" rel="noopener">Read Ministry of Jal Shakti update ↗</a></div>
+    </article>
+    <article class="project-card">
+      <img src="https://images.unsplash.com/photo-1523742815115-9f4a6b7e9e2e?auto=format&fit=crop&w=1000&q=85" alt="Crop rows in a cultivated field">
+      <div class="project-content"><span class="tag">INDIA • FARMER IRRIGATION</span><h3>Pradhan Mantri Krishi Sinchayee Yojana</h3><p>PMKSY supports irrigation access and more efficient water use. Its interventions include irrigation infrastructure, watershed development and micro-irrigation such as drip and sprinkler systems.</p><div class="project-facts"><span class="fact">Drip irrigation</span><span class="fact">Sprinkler systems</span><span class="fact">Watershed development</span></div><a class="read-link" href="https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159085&lang=2&reg=48" target="_blank" rel="noopener">Read PIB programme overview ↗</a></div>
+    </article>
+    <article class="project-card">
+      <img src="https://images.unsplash.com/photo-1508615070457-7ba0f9f4b6e8?auto=format&fit=crop&w=1000&q=85" alt="Drone flying above agricultural land">
+      <div class="project-content"><span class="tag">JAIPUR • TECHNOLOGY & WATERSHEDS</span><h3>REWARD Programme: Satellite & Drone-based Watershed Planning</h3><p>A Jaipur workshop brought together government and technical stakeholders to discuss satellite and drone surveys for watershed planning, monitoring and evaluation under the REWARD programme.</p><div class="project-facts"><span class="fact">Jaipur workshop</span><span class="fact">16 July 2026</span><span class="fact">Watershed monitoring</span></div><a class="read-link" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2285419&lang=1&reg=48" target="_blank" rel="noopener">Read PIB announcement ↗</a></div>
+    </article>
+  </div>
 </section>
 
+<section class="section" id="news">
+  <div class="container">
+    <div class="section-head"><span class="kicker">Newsroom</span><h2>Latest Agriculture & Water News</h2><p>Browse news by topic. Connect a NewsData.io API key to load articles dynamically; featured government projects above remain available as verified reading material.</p></div>
+    <div class="news-toolbar"><div class="filters" id="newsFilters">
+      <button class="filter-btn active" data-topic="all">All Updates</button><button class="filter-btn" data-topic="agriculture">Agriculture</button><button class="filter-btn" data-topic="farmers">Farmers</button><button class="filter-btn" data-topic="rainwater">Rainwater</button><button class="filter-btn" data-topic="water">Water Conservation</button><button class="filter-btn" data-topic="schemes">Government Schemes</button>
+    </div><input class="news-search" id="newsSearch" type="search" placeholder="Search news..."></div>
+    <div class="news-grid" id="newsGrid">
+      <article class="news-card"><span class="tag">WATER CONSERVATION</span><h3>Catch the Rain: India's renewed call for water conservation</h3><p>Learn about rainwater harvesting, recharge pits, restoration of traditional water bodies and community participation.</p><div class="news-meta"><span>PIB • 26 Oct 2026</span><a class="read-link" href="https://www.pib.gov.in/FactsheetDetails.aspx?Id=151140&lang=1&reg=3" target="_blank" rel="noopener">Read ↗</a></div></article>
+      <article class="news-card"><span class="tag">FARMERS & IRRIGATION</span><h3>PMKSY: A decade of irrigation-led agricultural transformation</h3><p>Explore irrigation development, watershed work and micro-irrigation support for more efficient water use.</p><div class="news-meta"><span>PIB • 30 Jun 2026</span><a class="read-link" href="https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159085&lang=2&reg=48" target="_blank" rel="noopener">Read ↗</a></div></article>
+      <article class="news-card"><span class="tag">RAJASTHAN</span><h3>Rajasthan's Jal Swavlamban Abhiyan 2.0</h3><p>State-led work on anicuts, ponds, johads and groundwater recharge to improve rural water availability.</p><div class="news-meta"><span>Rajasthan CMO • 5 Apr 2026</span><a class="read-link" href="https://cmo.rajasthan.gov.in/programdetail/237851" target="_blank" rel="noopener">Read ↗</a></div></article>
+    </div>
+    <p class="notice" id="newsStatus" aria-live="polite">Showing selected government and programme updates. Add your API key below to fetch more news.</p>
+    <details class="api-panel"><summary>Connect live news API (NewsData.io)</summary>
+      <p class="small-note">Create a free account at newsdata.io and paste your API key to test the news feed. This browser-only setup is for learning/local testing. For a public website, move the key to a backend/serverless function so visitors cannot see it.</p>
+      <div class="api-row"><input id="apiKey" type="password" placeholder="Paste NewsData.io API key"><button class="btn" id="connectApi">Load News</button><button class="filter-btn" id="clearApi">Clear</button></div>
+      <p class="small-note">API documentation: <a class="read-link" href="https://newsdata.io/documentation" target="_blank" rel="noopener">NewsData.io documentation ↗</a>. Free-tier limits and availability may change.</p>
+    </details>
+  </div>
+</section>
 
+<section class="section soft" id="harvesting">
+  <div class="container">
+    <div class="section-head"><span class="kicker">Learn the basics</span><h2>Methods of Rainwater Harvesting</h2><p>Different techniques suit different buildings, soil types, rainfall patterns and water requirements.</p></div>
+    <div class="methods-grid">
+      <article class="method"><div class="method-num">01</div><h3>Rooftop Harvesting</h3><p>Collect rooftop runoff through gutters and pipes, pass it through suitable filtration and store it in a covered tank.</p></article>
+      <article class="method"><div class="method-num">02</div><h3>Surface Runoff Collection</h3><p>Guide rainwater flowing over land into suitable ponds, reservoirs or other collection structures.</p></article>
+      <article class="method"><div class="method-num">03</div><h3>Groundwater Recharge</h3><p>Use properly designed recharge pits, trenches or wells to help filtered water infiltrate into the ground.</p></article>
+      <article class="method"><div class="method-num">04</div><h3>Farm Ponds</h3><p>Store runoff in appropriately designed farm ponds for later agricultural use, subject to local conditions.</p></article>
+      <article class="method"><div class="method-num">05</div><h3>Check Dams & Johads</h3><p>Small barriers and traditional structures can slow runoff, retain water and support recharge where suitable.</p></article>
+      <article class="method"><div class="method-num">06</div><h3>Traditional Rajasthan Systems</h3><p>Explore tankas, kunds, baoris and johads—local approaches developed for water-scarce environments.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="calculator">
+  <div class="container">
+    <div class="section-head"><span class="kicker">Plan your collection system</span><h2>Rainwater Potential Calculator</h2><p>Estimate the volume of rainwater that could be collected from a rooftop during a rainfall event.</p></div>
+    <div class="calculator">
+      <div>
+        <div class="form-group"><label for="roofArea">Roof catchment area (square metres)</label><input id="roofArea" type="number" min="1" value="100"></div>
+        <div class="form-group"><label for="rainfall">Rainfall (millimetres)</label><input id="rainfall" type="number" min="0" step="0.1" value="50"></div>
+        <div class="form-group"><label for="runoff">Runoff coefficient (0 to 1)</label><input id="runoff" type="number" min="0" max="1" step="0.05" value="0.8"></div>
+        <button class="btn" id="calculateBtn">Calculate Potential</button>
+        <p class="notice">Estimate only. Actual collection depends on roof material, losses, first-flush diversion, filtration and system design.</p>
+      </div>
+      <div class="result-box"><span>Estimated harvestable water</span><strong id="resultLitres">4,000 L</strong><p id="resultCubic">Approximately 4.00 cubic metres</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="farmers">
+  <div class="container">
+    <div class="section-head"><span class="kicker">Practical knowledge</span><h2>Farmers' Corner</h2><p>Simple water-smart practices and useful official resources for agricultural communities.</p></div>
+    <div class="resource-grid">
+      <article class="resource"><div class="emoji">🚿</div><h3>Drip Irrigation</h3><p>Deliver water near plant roots to reduce avoidable losses.</p><a class="read-link" href="https://pmksy.gov.in/" target="_blank" rel="noopener">PMKSY portal ↗</a></article>
+      <article class="resource"><div class="emoji">🌾</div><h3>Watershed Management</h3><p>Learn how soil and water conservation support rainfed farming.</p><a class="read-link" href="https://dolr.gov.in/" target="_blank" rel="noopener">Department of Land Resources ↗</a></article>
+      <article class="resource"><div class="emoji">🌦️</div><h3>Weather Forecasts</h3><p>Check forecasts before planning field operations and irrigation.</p><a class="read-link" href="https://mausam.imd.gov.in/" target="_blank" rel="noopener">India Meteorological Department ↗</a></article>
+      <article class="resource"><div class="emoji">🏛️</div><h3>Farmer Schemes</h3><p>Find official information about agriculture programmes and support.</p><a class="read-link" href="https://agricoop.nic.in/" target="_blank" rel="noopener">Agriculture Ministry ↗</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container"><div class="cta"><div><span class="kicker" style="color:#bbf7d0">Take action</span><h2>Make every drop count.</h2><p>Start with one practical step: collect rainwater, repair a leak or share water-saving knowledge.</p></div><a class="btn light" href="#harvesting">Explore harvesting methods ↗</a></div></div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div><a class="brand" href="#home" style="color:white">Rainwater<span>.</span></a><p>An educational platform promoting rainwater harvesting, water conservation and sustainable agriculture.</p></div>
+      <div><h3>Explore</h3><div class="footer-links"><a href="#initiatives">Major Initiatives</a><a href="#news">Latest News</a><a href="#harvesting">Harvesting Methods</a><a href="#calculator">Rainwater Calculator</a></div></div>
+      <div><h3>Official Resources</h3><div class="footer-links"><a href="https://jalshakti-dowr.gov.in/" target="_blank" rel="noopener">Ministry of Jal Shakti</a><a href="https://cmo.rajasthan.gov.in/" target="_blank" rel="noopener">Rajasthan CMO</a><a href="https://pib.gov.in/" target="_blank" rel="noopener">Press Information Bureau</a><a href="https://mausam.imd.gov.in/" target="_blank" rel="noopener">India Meteorological Department</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Rainwater. Educational project.</span><span>Verify scheme eligibility and technical advice through official departments.</span></div>
+  </div>
+</footer>
+
+<script>
+const menuBtn=document.getElementById('menuBtn');
+const navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>navLinks.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+
+// Rainwater estimate: litres = roof area (m²) × rainfall (mm) × runoff coefficient.
+function calculateRainwater(){
+  const area=Number(document.getElementById('roofArea').value);
+  const rain=Number(document.getElementById('rainfall').value);
+  const coefficient=Number(document.getElementById('runoff').value);
+  if(!Number.isFinite(area)||!Number.isFinite(rain)||!Number.isFinite(coefficient)||area<=0||rain<0||coefficient<0||coefficient>1){
+    alert('Enter a roof area above 0, rainfall of 0 or more, and a runoff coefficient between 0 and 1.');return;
+  }
+  const litres=area*rain*coefficient;
+  document.getElementById('resultLitres').textContent=Math.round(litres).toLocaleString('en-IN')+' L';
+  document.getElementById('resultCubic').textContent='Approximately '+(litres/1000).toFixed(2)+' cubic metres';
+}
+document.getElementById('calculateBtn').addEventListener('click',calculateRainwater);
+
+// News categories use keyword queries against NewsData.io.
+// API keys in front-end code are visible to visitors: use a backend proxy before public deployment.
+const topicQueries={
+  all:'agriculture OR farmers OR rainwater OR water conservation India',
+  agriculture:'agriculture farming India',
+  farmers:'Indian farmers crop farming',
+  rainwater:'rainwater harvesting India',
+  water:'water conservation groundwater recharge India',
+  schemes:'Indian government agriculture water schemes'
+};
+let activeTopic='all';
+let loadedArticles=[];
+const newsGrid=document.getElementById('newsGrid');
+const newsStatus=document.getElementById('newsStatus');
+function escapeHTML(value=''){
+  return String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+}
+function renderNews(){
+  const term=document.getElementById('newsSearch').value.trim().toLowerCase();
+  const filtered=loadedArticles.filter(item=>{
+    const text=((item.title||'')+' '+(item.description||'')+' '+(item.source_id||'')).toLowerCase();
+    return text.includes(term);
+  });
+  if(!filtered.length){
+    newsGrid.innerHTML='<div class="news-empty">No matching articles found. Try another category or search term.</div>';return;
+  }
+  newsGrid.innerHTML=filtered.map(item=>{
+    const title=escapeHTML(item.title||'Untitled article');
+    const description=escapeHTML((item.description||item.content||'Open the original article to read more.').slice(0,220));
+    const source=escapeHTML(item.source_id||'News source');
+    const date=item.pubDate?new Date(item.pubDate).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}):'Date unavailable';
+    const url=item.link&&/^https?:\/\//i.test(item.link)?item.link:'#';
+    return `<article class="news-card"><span class="tag">${escapeHTML(activeTopic==='all'?'LATEST UPDATE':activeTopic.toUpperCase())}</span><h3>${title}</h3><p>${description}</p><div class="news-meta"><span>${source} • ${date}</span><a class="read-link" href="${escapeHTML(url)}" target="_blank" rel="noopener">Read ↗</a></div></article>`;
+  }).join('');
+}
+async function loadNews(){
+  const key=document.getElementById('apiKey').value.trim();
+  if(!key){newsStatus.textContent='Please enter your NewsData.io API key first.';return;}
+  newsStatus.textContent='Loading news articles…';
+  newsGrid.innerHTML='<div class="news-empty">Fetching articles. Please wait…</div>';
+  const endpoint='https://newsdata.io/api/1/latest?apikey='+encodeURIComponent(key)+'&q='+encodeURIComponent(topicQueries[activeTopic])+'&country=in&language=en';
+  try{
+    const response=await fetch(endpoint);
+    const data=await response.json();
+    if(!response.ok||data.status==='error') throw new Error(data.results?.message||data.message||'The API request failed. Check your key and plan limits.');
+    loadedArticles=Array.isArray(data.results)?data.results:[];
+    renderNews();
+    newsStatus.textContent=loadedArticles.length?'Loaded '+loadedArticles.length+' articles from NewsData.io.':'No articles returned for this topic. Try another category.';
+  }catch(error){
+    newsGrid.innerHTML='<div class="news-empty">Could not load news. '+escapeHTML(error.message)+' Check your API key, internet connection and provider limits.</div>';
+    newsStatus.textContent='News API request was not successful.';
+  }
+}
+document.getElementById('connectApi').addEventListener('click',loadNews);
+document.getElementById('clearApi').addEventListener('click',()=>{
+  document.getElementById('apiKey').value='';loadedArticles=[];newsStatus.textContent='API key cleared. Showing the built-in government updates is not affected.';
+});
+document.getElementById('newsSearch').addEventListener('input',()=>{if(loadedArticles.length)renderNews();});
+document.getElementById('newsFilters').addEventListener('click',event=>{
+  const button=event.target.closest('button[data-topic]');
+  if(!button)return;
+  activeTopic=button.dataset.topic;
+  document.querySelectorAll('.filter-btn[data-topic]').forEach(btn=>btn.classList.toggle('active',btn===button));
+  if(document.getElementById('apiKey').value.trim())loadNews();
+  else{
+    loadedArticles=[];
+    newsGrid.innerHTML='<div class="news-empty">Select “Connect live news API” below and add your NewsData.io key to fetch articles in this category. Verified government updates are available in the Major Initiatives section.</div>';
+    newsStatus.textContent='Selected category: '+button.textContent+'. Connect the news API to load matching articles.';
+  }
+});
+calculateRainwater();
+</script>
 </body>
-
 </html>
